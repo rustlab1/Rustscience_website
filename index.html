@@ -286,6 +286,19 @@
     .pub-link-btn svg { width: 15px; height: 15px; fill: currentColor; }
 
     /* ── Highlighted pub cards ─── */
+    .pub-attention { margin-bottom: 40px; }
+    .pub-attention-note { font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; max-width: 760px; margin: -8px 0 18px; }
+    .pub-attention-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .pub-attention-item { display: flex; align-items: center; gap: 14px; background: var(--card-bg, #fff); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+    .pub-attention-item .altmetric-embed { flex: 0 0 64px; min-height: 64px; }
+    .pub-attention-journal { font-size: 0.7rem; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 3px; }
+    .pub-attention-title { font-size: 0.84rem; font-weight: 600; color: var(--text); line-height: 1.4; text-decoration: none; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    .pub-attention-title:hover { color: var(--primary); }
+    .pub-list-card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; }
+    .pub-card-footer { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .pub-am { line-height: 0; }
+    @media (max-width: 900px) { .pub-attention-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .pub-attention-grid { grid-template-columns: 1fr; } }
     .pub-highlight-label { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--primary); margin-bottom: 18px; }
     .pub-cards-grid {
       display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; margin-bottom: 44px;
@@ -1089,6 +1102,37 @@
     </div>
 
     <!-- ── Highlighted Publications ── -->
+    <div class="pub-attention fade-in">
+      <div class="pub-highlight-label">Most discussed</div>
+      <p class="pub-attention-note">Online attention to our papers as tracked by Altmetric, which counts mentions in news, blogs, policy documents and social media. Every paper in the list below shows its own score, and you can hover over a badge for details.</p>
+      <div class="pub-attention-grid">
+        <div class="pub-attention-item">
+          <span class="altmetric-embed pub-am" data-badge-type="donut" data-badge-popover="bottom" data-hide-no-mentions="true" data-doi="10.1038/s41467-025-63725-3"></span>
+          <div class="pub-attention-text"><div class="pub-attention-journal">Nature Communications · 2025</div><a class="pub-attention-title" href="https://doi.org/10.1038/s41467-025-63725-3" target="_blank" rel="noopener noreferrer">Neural xenografts contribute to long-term recovery in stroke via molecular graft-host crosstalk</a></div>
+        </div>
+        <div class="pub-attention-item">
+          <span class="altmetric-embed pub-am" data-badge-type="donut" data-badge-popover="bottom" data-hide-no-mentions="true" data-pmid="35120590"></span>
+          <div class="pub-attention-text"><div class="pub-attention-journal">Cell Metab · 2022</div><a class="pub-attention-title" href="https://pubmed.ncbi.nlm.nih.gov/35120590/" target="_blank" rel="noopener noreferrer">Selenium mediates exercise-induced adult neurogenesis and reverses learning deficits induced by hippocampal injury and aging</a></div>
+        </div>
+        <div class="pub-attention-item">
+          <span class="altmetric-embed pub-am" data-badge-type="donut" data-badge-popover="bottom" data-hide-no-mentions="true" data-pmid="37957261"></span>
+          <div class="pub-attention-text"><div class="pub-attention-journal">Nat Rev Neurol · 2023</div><a class="pub-attention-title" href="https://pubmed.ncbi.nlm.nih.gov/37957261/" target="_blank" rel="noopener noreferrer">Molecular biomarkers for vascular cognitive impairment and dementia</a></div>
+        </div>
+        <div class="pub-attention-item">
+          <span class="altmetric-embed pub-am" data-badge-type="donut" data-badge-popover="bottom" data-hide-no-mentions="true" data-doi="10.1002/advs.202504154"></span>
+          <div class="pub-attention-text"><div class="pub-attention-journal">Advanced Science · 2025</div><a class="pub-attention-title" href="https://doi.org/10.1002/advs.202504154" target="_blank" rel="noopener noreferrer">Delayed Transplantation of Neural Stem Cells Improves Initial Graft Survival after Stroke</a></div>
+        </div>
+        <div class="pub-attention-item">
+          <span class="altmetric-embed pub-am" data-badge-type="donut" data-badge-popover="bottom" data-hide-no-mentions="true" data-doi="10.64898/2026.06.30.735556"></span>
+          <div class="pub-attention-text"><div class="pub-attention-journal">bioRxiv (Preprint) · 2026</div><a class="pub-attention-title" href="https://www.biorxiv.org/content/10.64898/2026.06.30.735556v1" target="_blank" rel="noopener noreferrer">Tracking claim changes from preprint to publication across 72,644 biomedical studies using large language models</a></div>
+        </div>
+        <div class="pub-attention-item">
+          <span class="altmetric-embed pub-am" data-badge-type="donut" data-badge-popover="bottom" data-hide-no-mentions="true" data-pmid="31235580"></span>
+          <div class="pub-attention-text"><div class="pub-attention-journal">PNAS · 2019</div><a class="pub-attention-title" href="https://pubmed.ncbi.nlm.nih.gov/31235580/" target="_blank" rel="noopener noreferrer">Nogo-A targeted therapy promotes vascular repair and functional recovery following stroke</a></div>
+        </div>
+      </div>
+    </div>
+
     <div class="fade-in">
       <div class="pub-highlight-label">Highlighted Publications</div>
       <div class="pub-cards-grid">
@@ -1102,7 +1146,7 @@
             <div class="pub-card-footer">
               <a href="https://doi.org/10.1038/s41467-025-63725-3" target="_blank" class="pub-card-link">
                 Read Paper <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
+              </a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1038/s41467-025-63725-3"></span>
             </div>
           </div>
         </div>
@@ -1116,7 +1160,7 @@
             <div class="pub-card-footer">
               <a href="https://doi.org/10.1002/advs.202504154" target="_blank" class="pub-card-link">
                 Read Paper <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
+              </a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1002/advs.202504154"></span>
             </div>
           </div>
         </div>
@@ -1130,7 +1174,7 @@
             <div class="pub-card-footer">
               <a href="https://doi.org/10.1186/s12974-025-03437-z" target="_blank" class="pub-card-link">
                 Read Paper <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
+              </a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1186/s12974-025-03437-z"></span>
             </div>
           </div>
         </div>
@@ -1144,7 +1188,7 @@
             <div class="pub-card-footer">
               <a href="https://doi.org/10.1016/j.celrep.2026.117285" target="_blank" class="pub-card-link">
                 Read Paper <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
+              </a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1016/j.celrep.2026.117285"></span>
             </div>
           </div>
         </div>
@@ -1158,7 +1202,7 @@
             <div class="pub-card-footer">
               <a href="https://pubmed.ncbi.nlm.nih.gov/40291694/" target="_blank" class="pub-card-link">
                 Read Paper <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
+              </a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="40291694"></span>
             </div>
           </div>
         </div>
@@ -1172,7 +1216,7 @@
             <div class="pub-card-footer">
               <a href="https://doi.org/10.1186/s12950-023-00346-x" target="_blank" class="pub-card-link">
                 Read Paper <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
+              </a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1186/s12950-023-00346-x"></span>
             </div>
           </div>
         </div>
@@ -1186,7 +1230,7 @@
             <div class="pub-card-footer">
               <a href="https://doi.org/10.3389/fimmu.2022.1080482" target="_blank" class="pub-card-link">
                 Read Paper <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
+              </a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.3389/fimmu.2022.1080482"></span>
             </div>
           </div>
         </div>
@@ -1207,34 +1251,40 @@
       <div class="pub-year-label">2026</div>
       <div class="pub-list-cards-grid">
           <div class="pub-list-card">
+            <div class="pub-list-card-journal">medRxiv (Preprint) · 2026</div>
+            <div class="pub-list-card-title">Large language models detect methodological errors that human peer review misses in clinical trials</div>
+            <div class="pub-list-card-authors">Brian D, Pereira Hernandez XI, Yin H, Koury J, <strong>Rust R</strong></div>
+            <div class="pub-list-card-foot"><a href="https://www.medrxiv.org/content/10.64898/2026.10.25.26366455v2" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.64898/2026.10.25.26366455"></span></div>
+          </div>
+          <div class="pub-list-card">
             <div class="pub-list-card-journal">bioRxiv (Preprint) · 2026</div>
             <div class="pub-list-card-title">Shared and disease-specific human brain vascular signatures in Alzheimer's disease, frontotemporal dementia, and Huntington's disease</div>
             <div class="pub-list-card-authors">Forster PM, Bracko O, <strong>Rust R</strong></div>
-            <a href="https://www.biorxiv.org/content/10.64898/2026.07.01.735865v1" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://www.biorxiv.org/content/10.64898/2026.07.01.735865v1" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.64898/2026.07.01.735865"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">bioRxiv (Preprint) · 2026</div>
             <div class="pub-list-card-title">Tracking claim changes from preprint to publication across 72,644 biomedical studies using large language models</div>
             <div class="pub-list-card-authors">Yin H, Ahn W, Forster PM, <strong>Rust R</strong></div>
-            <a href="https://www.biorxiv.org/content/10.64898/2026.06.30.735556v1" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://www.biorxiv.org/content/10.64898/2026.06.30.735556v1" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.64898/2026.06.30.735556"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">bioRxiv (Preprint) · 2026</div>
             <div class="pub-list-card-title">Vascular and synaptic proteomes reveal blood-brain barrier disruption and postsynaptic remodeling in human temporal lobe epilepsy</div>
             <div class="pub-list-card-authors">Spillard G, Zhang M, Atai NA, Bosworth A, Clementel VA, Russin JJ, …, <strong>Rust R</strong></div>
-            <a href="https://www.biorxiv.org/content/10.64898/2026.06.11.731740v1" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://www.biorxiv.org/content/10.64898/2026.06.11.731740v1" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.64898/2026.06.11.731740"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Cell Rep · 2026</div>
             <div class="pub-list-card-title">Multi-omic profiling reveals pericyte and smooth muscle cell contributions to CADASIL pathology in cell-specific Notch3 mutant mice</div>
             <div class="pub-list-card-authors">Huang Y, Clementel V, Zhang M, …, <strong>Rust R</strong></div>
-            <a href="https://doi.org/10.1016/j.celrep.2026.117285" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://doi.org/10.1016/j.celrep.2026.117285" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1016/j.celrep.2026.117285"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Adv Sci (Weinh) · 2026</div>
             <div class="pub-list-card-title">"Time Is Brain" — for Cell Therapies</div>
             <div class="pub-list-card-authors">Yin H, Brian D, Weber RZ, Lyden PD, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/41250948/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/41250948/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="41250948"></span></div>
           </div>
       </div>
     </div>
@@ -1245,73 +1295,73 @@
             <div class="pub-list-card-journal">Bioengineering (Basel) · 2025</div>
             <div class="pub-list-card-title">A Bivalent Protease-Activated Receptor-Derived Peptide Mimics Neuronal Anti-Apoptotic Activity of Activated Protein C</div>
             <div class="pub-list-card-authors">Sagare A, Kim Y, Kisler K, <strong>Rust R</strong>, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/41007144/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/41007144/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="41007144"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Front Cell Neurosci · 2025</div>
             <div class="pub-list-card-title">APOE genotype-dependent differences in human astrocytic energy metabolism</div>
             <div class="pub-list-card-authors">Budny V, Bodenmann C, Zürcher KJ, …, <strong>Rust R</strong>, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/40958776/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/40958776/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="40958776"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Nat Commun · 2025</div>
             <div class="pub-list-card-title">Neural xenografts contribute to long-term recovery in stroke via molecular graft-host crosstalk</div>
             <div class="pub-list-card-authors">Weber RZ, Achón Buil B, Rentsch NH, …, <strong>Rust R</strong></div>
-            <a href="https://doi.org/10.1038/s41467-025-63725-3" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://doi.org/10.1038/s41467-025-63725-3" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1038/s41467-025-63725-3"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Stem Cells · 2025</div>
             <div class="pub-list-card-title">Brain pericytes derived from human pluripotent stem cells retain vascular and phagocytic functions under hypoxia</div>
             <div class="pub-list-card-authors">Zhang M, Kim Y, Bosworth A, …, Sagare AP, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/40737487/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/40737487/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="40737487"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Stem Cell Reports · 2025</div>
             <div class="pub-list-card-title">How neural stem cell therapy promotes brain repair after stroke</div>
             <div class="pub-list-card-authors">Weber RZ, <strong>Rust R</strong>, Tackenberg C</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/40409262/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/40409262/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="40409262"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Adv Sci (Weinh) · 2025</div>
             <div class="pub-list-card-title">Delayed Transplantation of Neural Stem Cells Improves Initial Graft Survival after Stroke</div>
             <div class="pub-list-card-authors">Weber RZ, Rentsch NH, Achón Buil B, …, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/40407281/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/40407281/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="40407281"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">bioRxiv (Preprint) · 2025</div>
             <div class="pub-list-card-title">Molecular signature and functional properties of human pluripotent stem cell-derived brain pericytes</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Sagare AP, Kisler K, Kim Y, Zhang M, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/40291694/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/40291694/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="40291694"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">J Neuroinflammation · 2025</div>
             <div class="pub-list-card-title">A molecular brain atlas reveals cellular shifts during the repair phase of stroke</div>
             <div class="pub-list-card-authors">Weber RZ, Achón Buil B, Rentsch NH, …, <strong>Rust R</strong></div>
-            <a href="https://doi.org/10.1186/s12974-025-03437-z" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://doi.org/10.1186/s12974-025-03437-z" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1186/s12974-025-03437-z"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Expert Opin Drug Deliv · 2025</div>
             <div class="pub-list-card-title">The blood-brain barrier as a treatment target for neurodegenerative disorders</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Sagare AP, Zhang M, Zlokovic BV, Kisler K</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/40096820/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/40096820/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="40096820"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Blood Vessel Thromb Hemost · 2025</div>
             <div class="pub-list-card-title">In vivo neuroprotection in ischemic stroke by activated protein C requires β-arrestin 2</div>
             <div class="pub-list-card-authors">Xiang B, Wang Y, <strong>Rust R</strong>, Kisler K, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/40093572/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/40093572/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="40093572"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Brain · 2025</div>
             <div class="pub-list-card-title">The blood-brain barrier: a help and a hindrance</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Yin H, Achón Buil B, Sagare AP, Kisler K</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/39969549/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/39969549/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="39969549"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Trends Mol Med · 2025</div>
             <div class="pub-list-card-title">Beyond pluripotency: Yamanaka factors drive brain growth and regeneration</div>
             <div class="pub-list-card-authors">Choi S, Zhang M, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/39668101/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/39668101/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="39668101"></span></div>
           </div>
       </div>
     </div>
@@ -1322,43 +1372,43 @@
             <div class="pub-list-card-journal">Trends Mol Med · 2024</div>
             <div class="pub-list-card-title">Science around the world</div>
             <div class="pub-list-card-authors">Burton JP, Kofoed RH, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/39648582/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/39648582/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="39648582"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">J Cereb Blood Flow Metab · 2024</div>
             <div class="pub-list-card-title">Nogo-A is secreted in extracellular vesicles, occurs in blood and can influence vascular permeability</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Holm MM, Egger M, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/38000040/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/38000040/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="38000040"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Brain · 2024</div>
             <div class="pub-list-card-title">Brain repair mechanisms after cell therapy for stroke</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Nih LR, Liberale L, Yin H, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/38916992/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/38916992/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="38916992"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Cereb Circ Cogn Behav · 2024</div>
             <div class="pub-list-card-title">Fluid biomarkers of the neurovascular unit in cerebrovascular disease and vascular cognitive disorders</div>
             <div class="pub-list-card-authors">Hansra GK, Jayasena T, Hosoki S, …, <strong>Rust R</strong>, Sagare A, Zlokovic B</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/38510579/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/38510579/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="38510579"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Data Brief · 2024</div>
             <div class="pub-list-card-title">Dataset on stroke infarct volume in rodents</div>
             <div class="pub-list-card-authors">Weber RZ, Bernardoni D, Rentsch NH, …, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/38406243/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/38406243/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="38406243"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Trends Mol Med · 2024</div>
             <div class="pub-list-card-title">Beneath the radar: immune-evasive cell sources for stroke therapy</div>
             <div class="pub-list-card-authors">Achón Buil B, Rentsch NH, Weber RZ, …, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/38272713/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/38272713/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="38272713"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Neuroimage · 2024</div>
             <div class="pub-list-card-title">A toolkit for stroke infarct volume estimation in rodents</div>
             <div class="pub-list-card-authors">Weber RZ, Bernardoni D, Rentsch NH, …, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/38219841/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/38219841/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="38219841"></span></div>
           </div>
       </div>
     </div>
@@ -1369,49 +1419,49 @@
             <div class="pub-list-card-journal">J Neurochem · 2023</div>
             <div class="pub-list-card-title">Leakage beyond the primary lesion: temporal analysis of cerebrovascular dysregulation at sites of hippocampal secondary neurodegeneration following cortical stroke</div>
             <div class="pub-list-card-authors">Hood RJ, Sanchez-Bezanilla S, Beard DJ, <strong>Rust R</strong>, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/38010732/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/38010732/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="38010732"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Nat Rev Neurol · 2023</div>
             <div class="pub-list-card-title">Molecular biomarkers for vascular cognitive impairment and dementia</div>
             <div class="pub-list-card-authors">Hosoki S, Hansra GK, Jayasena T, …, <strong>Rust R</strong>, Sagare A</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/37957261/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/37957261/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="37957261"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">J Inflamm (Lond) · 2023</div>
             <div class="pub-list-card-title">Ischemic stroke-related gene expression profiles across species: a meta-analysis</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong></div>
-            <a href="https://doi.org/10.1186/s12950-023-00346-x" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://doi.org/10.1186/s12950-023-00346-x" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.1186/s12950-023-00346-x"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Cell Metab · 2023</div>
             <div class="pub-list-card-title">Selenium mediates exercise-induced adult neurogenesis and reverses learning deficits induced by hippocampal injury and aging</div>
             <div class="pub-list-card-authors">Leiter O, Zhuo Z, <strong>Rust R</strong>, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/37285804/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/37285804/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="37285804"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Eur J Clin Invest · 2023</div>
             <div class="pub-list-card-title">Rebooting disruptive science: exploring the challenges and potential solutions</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/36965020/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/36965020/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="36965020"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Angiogenesis · 2023</div>
             <div class="pub-list-card-title">The vascular gene Apold1 is dispensable for normal development but controls angiogenesis under pathological conditions</div>
             <div class="pub-list-card-authors">Fan Z, Ardicoglu R, Batavia AA, <strong>Rust R</strong>, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/36933174/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/36933174/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="36933174"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Brain · 2023</div>
             <div class="pub-list-card-title">Editing a gateway for cell therapy across the blood-brain barrier</div>
             <div class="pub-list-card-authors">Achón Buil B, Tackenberg C, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/36397727/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/36397727/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="36397727"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">J Cereb Blood Flow Metab · 2023</div>
             <div class="pub-list-card-title">Preserving stroke penumbra by targeting lipid signalling</div>
             <div class="pub-list-card-authors">Achón Buil B, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/35999812/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/35999812/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="35999812"></span></div>
           </div>
       </div>
     </div>
@@ -1422,67 +1472,67 @@
             <div class="pub-list-card-journal">Front Immunol · 2022</div>
             <div class="pub-list-card-title">Molecular and anatomical roadmap of stroke pathology in immunodeficient mice</div>
             <div class="pub-list-card-authors">Weber RZ, Mulders G, Perron P, Tackenberg C, <strong>Rust R</strong></div>
-            <a href="https://doi.org/10.3389/fimmu.2022.1080482" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://doi.org/10.3389/fimmu.2022.1080482" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-doi="10.3389/fimmu.2022.1080482"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">BMC Biol · 2022</div>
             <div class="pub-list-card-title">Deep learning-based behavioral profiling of rodent stroke recovery</div>
             <div class="pub-list-card-authors">Weber RZ, Mulders G, Kaiser J, Tackenberg C, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/36243716/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/36243716/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="36243716"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">J Transl Med · 2022</div>
             <div class="pub-list-card-title">Xeno-free induced pluripotent stem cell-derived neural progenitor cells for in vivo applications</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Weber RZ, Generali M, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/36114512/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/36114512/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="36114512"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Neuroscientist · 2022</div>
             <div class="pub-list-card-title">Stem Cell Therapy for Repair of the Injured Brain: Five Principles</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Tackenberg C</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/35968796/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/35968796/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="35968796"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Brain · 2022</div>
             <div class="pub-list-card-title">Stimulation of the cuneiform nucleus enables training and boosts recovery after spinal cord injury</div>
             <div class="pub-list-card-authors">Hofer AS, Scheuber MI, Sartori AM, …, <strong>Rust R</strong>, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/35583160/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/35583160/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="35583160"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Stem Cell Reports · 2022</div>
             <div class="pub-list-card-title">APOE2, E3, and E4 differentially modulate cellular homeostasis, cholesterol metabolism, and inflammatory response in isogenic iPSC-derived astrocytes</div>
             <div class="pub-list-card-authors">de Leeuw SM, Kirschner AWT, Lindner K, <strong>Rust R</strong>, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/35545024/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/35545024/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="35545024"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">J Vis Exp · 2022</div>
             <div class="pub-list-card-title">Intracerebral Transplantation and In Vivo Bioluminescence Tracking of Human Neural Progenitor Cells</div>
             <div class="pub-list-card-authors">Weber RZ, Bodenmann C, Uhr D, …, <strong>Rust R</strong>, Tackenberg C</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/35156654/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/35156654/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="35156654"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Cell Metab · 2022</div>
             <div class="pub-list-card-title">Selenium mediates exercise-induced adult neurogenesis and reverses learning deficits induced by hippocampal injury and aging</div>
             <div class="pub-list-card-authors">Leiter O, Zhuo Z, <strong>Rust R</strong>, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/35120590/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/35120590/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="35120590"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Exp Neurol · 2022</div>
             <div class="pub-list-card-title">Slow development of bladder malfunction parallels spinal cord fiber sprouting and interneurons' loss after spinal cord transection</div>
             <div class="pub-list-card-authors">Sartori AM, Hofer AS, Scheuber MI, <strong>Rust R</strong>, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/34826427/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/34826427/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="34826427"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Trends Neurosci · 2022</div>
             <div class="pub-list-card-title">'Scary' pericytes: the fibrotic scar in brain and spinal cord lesions</div>
             <div class="pub-list-card-authors">Rentsch NH, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/34774344/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/34774344/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="34774344"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Methods Mol Biol · 2022</div>
             <div class="pub-list-card-title">Isolation and Culture of Adult Hippocampal Precursor Cells as Free-Floating Neurospheres</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Walker TL</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/34557999/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/34557999/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="34557999"></span></div>
           </div>
       </div>
     </div>
@@ -1493,19 +1543,19 @@
             <div class="pub-list-card-journal">Brain Pathol · 2021</div>
             <div class="pub-list-card-title">Astrocytes for brain repair: more than just a neuron's sidekick</div>
             <div class="pub-list-card-authors">Weber RZ, Perron P, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/34196052/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/34196052/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="34196052"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Eur J Clin Invest · 2021</div>
             <div class="pub-list-card-title">iPS-derived pericytes for neurovascular regeneration</div>
             <div class="pub-list-card-authors">Kirabali T, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/34050924/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/34050924/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="34050924"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">J Cereb Blood Flow Metab · 2021</div>
             <div class="pub-list-card-title">Towards blood biomarkers for stroke patients</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/33563080/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/33563080/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="33563080"></span></div>
           </div>
       </div>
     </div>
@@ -1516,25 +1566,25 @@
             <div class="pub-list-card-journal">Front Physiol · 2020</div>
             <div class="pub-list-card-title">Characterization of the blood-brain barrier disruption in the photothrombotic stroke model</div>
             <div class="pub-list-card-authors">Weber RZ, Grönnert L, Mulders G, …, <strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/33262704/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/33262704/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="33262704"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Brain Pathol · 2020</div>
             <div class="pub-list-card-title">Distinct changes in all major components of the neurovascular unit across different neuropathological stages of Alzheimer's disease</div>
             <div class="pub-list-card-authors">Kirabali T, <strong>Rust R</strong>, Rigotti S, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/32866303/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/32866303/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="32866303"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Front Neurosci · 2020</div>
             <div class="pub-list-card-title">A practical guide to the automated analysis of vascular growth, maturation and injury in the brain</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Kirabali T, Grönnert L, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/32265643/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/32265643/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="32265643"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">J Cereb Blood Flow Metab · 2020</div>
             <div class="pub-list-card-title">Insights into the dual role of angiogenesis following stroke</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong></div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/32065073/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/32065073/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="32065073"></span></div>
           </div>
       </div>
     </div>
@@ -1545,31 +1595,31 @@
             <div class="pub-list-card-journal">Sci Rep · 2019</div>
             <div class="pub-list-card-title">Anti-Nogo-A antibodies prevent vascular leakage and act as pro-angiogenic factors following stroke</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Weber RZ, Grönnert L, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/31882970/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/31882970/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="31882970"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Trends Neurosci · 2019</div>
             <div class="pub-list-card-title">Refueling the ischemic CNS: guidance molecules for vascular repair</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Grönnert L, Weber RZ, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/31285047/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/31285047/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="31285047"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Proc Natl Acad Sci USA · 2019</div>
             <div class="pub-list-card-title">Nogo-A targeted therapy promotes vascular repair and functional recovery following stroke</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Grönnert L, Gantner C, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/31235580/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/31235580/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="31235580"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Sci Rep · 2019</div>
             <div class="pub-list-card-title">A revised view on growth and remodeling in the retinal vasculature</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Grönnert L, Dogançay B, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/30824785/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/30824785/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="30824785"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">FASEB J · 2019</div>
             <div class="pub-list-card-title">Pro- and antiangiogenic therapies: current status and clinical implications</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Gantner C, Schwab ME</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/30085886/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/30085886/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="30085886"></span></div>
           </div>
       </div>
     </div>
@@ -1580,25 +1630,25 @@
             <div class="pub-list-card-journal">Front Immunol · 2018</div>
             <div class="pub-list-card-title">T lymphocytes contribute to the control of baseline neural precursor cell proliferation</div>
             <div class="pub-list-card-authors">Walker TL, Schallenberg S, Rund N, …, <strong>Rust R</strong>, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/30619254/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/30619254/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="30619254"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Trends Neurosci · 2018</div>
             <div class="pub-list-card-title">Inflammation after stroke: a local rather than systemic response?</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Grönnert L, Schwab ME</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/30327142/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/30327142/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="30327142"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">PLoS One · 2018</div>
             <div class="pub-list-card-title">Loss of Nogo-A, encoded by the schizophrenia risk gene Rtn4, reduces mGlu3 expression and causes hyperexcitability in hippocampal CA3 circuits</div>
             <div class="pub-list-card-authors">Berry S, Weinmann O, Fritz AK, <strong>Rust R</strong>, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/30040841/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/30040841/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="30040841"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">Trends Mol Med · 2018</div>
             <div class="pub-list-card-title">Stroke promotes systemic endothelial inflammation and atherosclerosis</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Hofer AS, Schwab ME</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/29747910/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/29747910/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="29747910"></span></div>
           </div>
       </div>
     </div>
@@ -1609,13 +1659,13 @@
             <div class="pub-list-card-journal">Sci Rep · 2017</div>
             <div class="pub-list-card-title">Mast cells increase adult neural precursor proliferation and differentiation</div>
             <div class="pub-list-card-authors">Wasielewska JM, Grönnert L, Rund N, …, <strong>Rust R</strong>, et al.</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/29259265/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/29259265/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="29259265"></span></div>
           </div>
           <div class="pub-list-card">
             <div class="pub-list-card-journal">J Neurosci · 2017</div>
             <div class="pub-list-card-title">Insights into the dual role of inflammation after spinal cord injury</div>
             <div class="pub-list-card-authors"><strong>Rust R</strong>, Kaiser J</div>
-            <a href="https://pubmed.ncbi.nlm.nih.gov/28469010/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <div class="pub-list-card-foot"><a href="https://pubmed.ncbi.nlm.nih.gov/28469010/" target="_blank" class="pub-list-card-link">View <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a><span class="altmetric-embed pub-am" data-badge-type="2" data-badge-popover="left" data-hide-no-mentions="true" data-pmid="28469010"></span></div>
           </div>
       </div>
     </div>
@@ -1637,6 +1687,32 @@
 
     <h3 class="news-subhead fade-in">Press Coverage</h3>
     <div class="news-grid fade-in">
+
+      <!-- Science: Nov 2026 -->
+      <article class="news-card">
+        <a href="https://www.science.org/content/article/ai-beats-scientists-finding-errors-clinical-research-papers" target="_blank" rel="noopener noreferrer" class="news-card-imglink"><img class="news-card-img" loading="lazy" src="Media_useful/news/science-llm-peer-review.jpg" alt="Figure from our medRxiv preprint comparing large language models with human peer reviewers" /></a>
+        <div class="news-card-top">
+          <span class="news-outlet">Science</span>
+          <span class="news-date">Nov 2026</span>
+        </div>
+        <span class="news-tag">AI &amp; Peer Review</span>
+        <h3 class="news-headline">AI beats scientists at finding errors in clinical research papers</h3>
+        <p class="news-blurb">Science covers our <a href="https://www.medrxiv.org/content/10.64898/2026.10.25.26366455v2" target="_blank" rel="noopener noreferrer">medRxiv preprint</a> showing that large language models find far more of the methodological errors inserted into clinical trial reports than human peer reviewers do.</p>
+        <a href="https://www.science.org/content/article/ai-beats-scientists-finding-errors-clinical-research-papers" target="_blank" rel="noopener noreferrer" class="news-link">Read article <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+      </article>
+
+      <!-- ResearchHub: 4 Nov 2026 -->
+      <article class="news-card">
+        <a href="https://x.com/ResearchHub/status/2118025881595887619" target="_blank" rel="noopener noreferrer" class="news-card-imglink"><img class="news-card-img" loading="lazy" src="Media_useful/news/researchhub-microplastics.jpg" alt="Still from the ResearchHub video about the Rust Lab" /></a>
+        <div class="news-card-top">
+          <span class="news-outlet">ResearchHub</span>
+          <span class="news-date">4 Nov 2026</span>
+        </div>
+        <span class="news-tag">Microplastics &middot; Alzheimer&#39;s</span>
+        <h3 class="news-headline">ResearchHub features the Rust Lab</h3>
+        <p class="news-blurb">A short video with Ruslan Rust and Gavin Spillard on our project studying how microplastics affect brain cells involved in Alzheimer's disease, funded through ResearchHub.</p>
+        <a href="https://x.com/ResearchHub/status/2118025881595887619" target="_blank" rel="noopener noreferrer" class="news-link">Watch video <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+      </article>
 
       <!-- Nature Briefing: 13 Jul 2026 -->
       <article class="news-card">
@@ -1870,7 +1946,7 @@
         <div class="team-location-badge usc">University of Southern California</div>
         <div class="team-pi-role">Principal Investigator</div>
         <div class="team-pi-name">Ruslan Rust</div>
-        <p class="team-pi-bio">Ruslan is an Assistant Professor of Neuroscience at the University of Southern California (USC). He previously served as principal investigator at the Institute for Regenerative Medicine at the University of Zurich. He completed his PhD at ETH Zurich in 2019, followed by postdoctoral training at the University of Zurich. His career has focused on developing regenerative therapies following experimental stroke in mice, combining preclinical research with molecular and genetic tools to advance cell therapies toward the clinical stage. In his free time, Ruslan enjoys outdoor activities, travel and sports.</p>
+        <p class="team-pi-bio">Ruslan is an Assistant Professor of Neuroscience at the University of Southern California (USC). He previously served as principal investigator at the Institute for Regenerative Medicine at the University of Zurich. He completed his PhD at ETH Zurich in 2019, followed by postdoctoral training at the University of Zurich. His career has focused on developing regenerative therapies following experimental stroke in mice, combining preclinical research with molecular and genetic tools to advance cell therapies toward the clinical stage.</p>
         <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap;">
           <a href="https://keck.usc.edu/faculty-search/ruslan-rust/" target="_blank" class="btn btn-primary" style="font-size:0.83rem;padding:8px 16px;">USC Faculty Profile</a>
           <a href="#publications" class="btn btn-outline" style="font-size:0.83rem;padding:8px 16px;">Publications</a>
@@ -1899,6 +1975,7 @@
           <div class="team-location-badge usc">USC</div>
           <div class="team-card-role">Postdoc</div>
           <div class="team-card-name">Allison Brookshier</div>
+          <p class="team-card-bio">Works on human brain slice models under oxygen-glucose deprivation (OGD).</p>
         </div>
       </div>
 
@@ -1946,6 +2023,7 @@
           <div class="team-location-badge usc">USC</div>
           <div class="team-card-role">BUGS Student</div>
           <div class="team-card-name">Russell Kuo</div>
+          <p class="team-card-bio">Works on the stroke atlas across different datasets.</p>
         </div>
       </div>
 
@@ -2126,6 +2204,12 @@
         <div class="collab-name">Pardes Habib</div>
         <div class="collab-institute">Dept. of Neurosurgery, Stanford University</div>
         <div class="collab-location">Stanford, USA</div>
+      </div>
+
+      <div class="collab-card">
+        <div class="collab-name">Akitsu Hotta</div>
+        <div class="collab-institute">Center for iPS Cell Research and Application (CiRA), Kyoto University</div>
+        <div class="collab-location">Kyoto, Japan</div>
       </div>
 
       <div class="collab-card">
@@ -2516,5 +2600,6 @@
   });
 </script>
 
+<script defer src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
 </body>
 </html>
